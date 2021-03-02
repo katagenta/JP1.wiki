@@ -6,7 +6,7 @@
 
 ## ■JP1　version11の考え方<br>
 ⇒SQM(効率的で・確かで・さらなる安全で)の実現<br>
-
+⇒version9-11は、AJS3に概要<br>
 
 ## ジョブ管理の概要<br>
 定型的・定期的な業務が指定の順序で実行される。<br>
@@ -80,6 +80,6 @@ JP1資源グループ名は半角だけ<br>
 ・他のJP1User<br>
 ・スケジューラサービス<br>
 
-WindowsはP
-UNIX・LINUXはU
-⇒パスが違うだけ
+WindowsはP<br>
+UNIX・LINUXはU<br>
+⇒パスが違うだけ<br>
