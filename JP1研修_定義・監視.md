@@ -58,14 +58,14 @@ JP1adminというユーザでログインする。<br>
 ⇒JP1/Base上にユーザマッピング情報として、JP1ユーザとOSユーザが1対1で管理されている。<br>
 JP1資源グループ・アクセス権限で権限制御されている。<br>
 
-#####　マネージャ・エージェント構成
+####　マネージャ・エージェント構成
 この場合、UNIX/Windows混在可能。以下が必要になる。<br>
 マネージャホストには、  JP1/AJS3 - Manager　、JP1/AJS3 - Base<br>
 ⇒実行ログ、実行日の情報、業務定義情報 etc.を持つ<br>
 エージェントホストには、JP1/AJS3 - Agent、JP1/AJS3 - Base<br>
 ⇒実行ファイルの情報を持つ<br>
 Viewerには、JP1/AJS3 - View<br>
-#####　シングルサーバ構成
+####　シングルサーバ構成
 マネージャホストには、  JP1/AJS3 - Manager　、JP1/AJS3 - Base<br>
 Viewerには、JP1/AJS3 - View<br>
 
